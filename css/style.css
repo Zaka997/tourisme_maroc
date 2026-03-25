@@ -1,0 +1,62 @@
+/* ── Global ─────────────────────────────────── */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* ── Hero ───────────────────────────────────── */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url('../images/hero.jpg') center/cover no-repeat;
+    height: 400px;
+    color: white;
+}
+
+/* ── Cards destinations ─────────────────────── */
+.dest-img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1) !important;
+}
+
+/* ── Navbar ─────────────────────────────────── */
+.navbar-brand {
+    font-size: 1.3rem;
+    letter-spacing: 0.5px;
+}
+
+/* ── Boutons ────────────────────────────────── */
+.btn-success {
+    background-color: #2d6a4f;
+    border-color: #2d6a4f;
+}
+
+.btn-success:hover {
+    background-color: #1b4332;
+    border-color: #1b4332;
+}
+
+.btn-outline-success {
+    color: #2d6a4f;
+    border-color: #2d6a4f;
+}
+
+.btn-outline-success:hover {
+    background-color: #2d6a4f;
+    border-color: #2d6a4f;
+}
+
+/* ── Footer ─────────────────────────────────── */
+footer {
+    margin-top: 50px;
+}
