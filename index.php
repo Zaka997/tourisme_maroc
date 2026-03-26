@@ -10,6 +10,7 @@ $destinations = $pdo->query("SELECT * FROM destination")->fetchAll(PDO::FETCH_AS
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tourisme Maroc</title>
+    <link rel="shortcut icon" href="images/logo.jpg">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
